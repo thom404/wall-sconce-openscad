@@ -1,3 +1,9 @@
 include <wallplate.scad>
+include <socketMount.scad>
 
-wallplate();
+$fn=360;
+
+color("red")
+    wallplate();
+// color("blue")
+//     socketMount();
