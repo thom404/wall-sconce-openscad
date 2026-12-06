@@ -1,5 +1,5 @@
 include <wallplate.scad>
-include <socketMount.scad>
+// include <socketMount.scad>
 
 $fn=360;
 
