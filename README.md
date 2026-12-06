@@ -1,3 +1,4 @@
+[OpenSCAD Cheatsheet](https://openscad.org/cheatsheet/).
 # OpenSCAD project template
 
 A reusable GitHub template for parametric OpenSCAD projects. Create a
