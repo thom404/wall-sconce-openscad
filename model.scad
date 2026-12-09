@@ -1,6 +1,6 @@
 include <parameters.scad>
 include <wallplate.scad>
-include <socketMount_minimal.scad>
+include <socketMount_minimal_bulbHook.scad>
 // include <slop-calbration.scad>
 // include <internal_thread_calibration.scad>
 
