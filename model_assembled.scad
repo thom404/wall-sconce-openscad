@@ -3,7 +3,7 @@ include <wallplate.scad>
 include <socketMount_minimal.scad>
 
 $fn=360;
-$slop = 0.1;
+$slop = 0.3;
 
 color("red")
     wallplate();
