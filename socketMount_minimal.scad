@@ -28,45 +28,23 @@ difference() {
         clamping_threaded_rod_internal();
     
     y_offset_hook = socket_mount_depth/2 + bulb_hook_depth/2 - bulb_hook_depth -1;
-
-    up(socket_mount_thickness - bulb_hook_thickness)
-    back(y_offset_hook)
-        bulbHook();
-
-    up(dovetail_height)
-    back(y_offset_hook + bulb_hook_depth/2 -8 )
-        bulbhook_screw();
-}
-    // uncomment this to see the clamping screw
-    // up(dovetail_height - 2)
-    //     clamping_screw();
 }
 
-module bulbHook() {
-    cuboid(
-    [bulb_hook_width, bulb_hook_depth, bulb_hook_thickness ],
-    rounding = 1,
-    edges = "Z",
-    anchor = BOT
-    );
+    back(socket_mount_depth/2-2.5)
+    up(socket_mount_thickness)
+    e27Mnt();
 }
 
 
-// module screws() {
-//     y_offset = socket_mount_depth/3 - 2.5;
-//     union() {
-//     translate([0,y_position_bulb_hook+y_offset - screwhole_y1,dovetail_height])
-//         screw_hole(spec="M4", length=8, head="button", anchor=TOP, counterbore=3, orient=DOWN);
+module e27Mnt() {
+    difference() {
+        cuboid([socket_mount_width,5,30],  edges=[BACK+RIGHT,BACK+LEFT], anchor = BOT, rounding = corner_radius);
+    threadDiameter = 18;
+    up(30/2 - threadDiameter/2)
+    /* Placeholder - measure socket thread and add it here*/
+    trapezoidal_threaded_rod(d=threadDiameter, l=5, pitch=2, internal=true, anchor=FRONT, orient=FRONT);
 
-//     translate([0,y_position_bulb_hook+y_offset - screwhole_y2,dovetail_height])
-//         screw_hole(spec="M4", length=8, head="button", anchor=TOP, counterbore=3, orient=DOWN);
-//     }
-// }
+    }
+}
 
-
-
-
-// up(dovetail_height + socket_mount_thickness/2)
-//     fwd(clamping_thread_y_offset)
-//         torx_mask(size=clamping_thread_diameter, l=10, $fa=1, $fs=1);
-// socketMount_minimal();
+socketMount_minimal();

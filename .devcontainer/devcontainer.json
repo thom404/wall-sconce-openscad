@@ -17,7 +17,8 @@
     "vscode": {
       "extensions": [
         "thijsdaniels.vscode-openscad-preview@0.7.0",
-        "Leathong.openscad-language-support@2.0.1"
+        "Leathong.openscad-language-support@2.0.1",
+        "mtsmfm.vscode-stl-viewer@0.3.0"
       ]
     }
   }
