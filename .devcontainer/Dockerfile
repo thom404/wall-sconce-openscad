@@ -4,7 +4,7 @@
 # The base image is pinned by digest so a rebuild always uses the same OpenSCAD
 # build. BOSL2 is not installed here; it comes from the git submodule in
 # vendor/BOSL2 and is found through OPENSCADPATH (see devcontainer.json).
-FROM openscad/openscad:trixie@sha256:a1e72647c652a76804a7baea44d5dfc444c1047fd77832336119cb1d70b6edc4
+FROM openscad/openscad:trixie@sha256:ed6fed381a366bdd3c375ec63199254914b7f1bb8f208e10d910467a6a31266e
 
 ARG USER_UID=1000
 ARG USER_GID=1000
